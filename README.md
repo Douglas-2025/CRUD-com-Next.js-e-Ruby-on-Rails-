@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # README
 
 This README would normally document whatever steps are necessary to get the
@@ -22,3 +23,6 @@ Things you may want to cover:
 * Deployment instructions
 
 * ...
+=======
+# CRUD-com-Next.js-e-Ruby-on-Rails-
+>>>>>>> aaeca6e47d27e1f71a3e1a81131163fb175127ac
